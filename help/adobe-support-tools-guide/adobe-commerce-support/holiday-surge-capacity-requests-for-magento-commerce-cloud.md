@@ -45,21 +45,21 @@ ht-degree: 0%
 
 ## サージキャパシティのリクエスト
 
-ホリデーシーズン中に追加のキャパシティが必要になると予想されるクラウドインフラストラクチャのAdobe Commerceのマーチャントは、[&#x200B; チケット内の日付と予想されるキャパシティのニーズを示すサージキャパシティのサポートチケット &#x200B;](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/how-to-request-temporary-magento-upsize.html)をヘルプセンターを通じて送信する必要があります。 容量を増やすには、ライセンス済みの超過容量を使用する必要があることに注意してください。
+ホリデーシーズン中に追加のキャパシティが必要になると予想されるクラウドインフラストラクチャのAdobe Commerceのマーチャントは、[&#x200B; チケット内の日付と予想されるキャパシティのニーズを示すサージキャパシティのサポートチケット &#x200B;](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/how-to-request-temporary-magento-upsize.html?lang=ja)をヘルプセンターを通じて送信する必要があります。 容量を増やすには、ライセンス済みの超過容量を使用する必要があることに注意してください。
 
 >[!NOTE]
 >
 >これらのチケットは、キャパシティが必要な場合に少なくとも48営業時間前に提出することをお勧めします。また、ブラックフライデー/サイバーマンデー期間のリクエストは、この期間のキャパシティが限られているため、可能な限り事前に行うことをお勧めします。
 
-繁忙期のトラフィックの準備に関する詳細なガイダンスが必要ですか？ アドビのクラウドインフラストラクチャを使用しているAdobe Commerceをご利用のマーチャントは、Adobeアカウントチームに連絡して、繁忙期を成功させるためのヘルプ、戦略、計画のヒントを入手できます。 また、年間を通じて戦略のヒントを得るには、[Adobe for Business ブログ &#x200B;](https://business.adobe.com/blog/)を参照することをお勧めします。
+繁忙期のトラフィックの準備に関する詳細なガイダンスが必要ですか？ アドビのクラウドインフラストラクチャを使用しているAdobe Commerceをご利用のマーチャントは、Adobeアカウントチームに連絡して、繁忙期を成功させるためのヘルプ、戦略、計画のヒントを入手できます。 また、年間を通じて戦略のヒントを得るには、[Adobe for Business ブログ &#x200B;](https://business.adobe.com/jp/blog/)を参照することをお勧めします。
 
 ## 関連トピックス
 
-包括的なクロスソリューションのチェックリストと、繁忙期に向けてシステムやチームを準備するためのベストプラクティスについては、[Adobe DX Unified Holiday Readiness Guide](https://experienceleague.adobe.com/en/docs/support-resources/data-sheets/unified-holiday-readiness)を参照してください。
+包括的なクロスソリューションのチェックリストと、繁忙期に向けてシステムやチームを準備するためのベストプラクティスについては、[Adobe DX Unified Holiday Readiness Guide](https://experienceleague.adobe.com/ja/docs/support-resources/data-sheets/unified-holiday-readiness)を参照してください。
 
 キャパシティの確認に関するリソース：
 
-* [Adobe Commerce クラウド版のCPU割り当て計算](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-cpu-allocation-calculation.html)
-* [Adobe Commerce on cloudでホストのインスタンスのアップサイズが必要かどうかを確認します](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-check-if-upsize-for-hosts-instances-is-needed.html)
-* [Adobe Commerce on cloud用のホストのCPU設定を確認します](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-check-hosts-cpu-configuration.html)
-* [Adobe Commerce on cloudの障害発生時の特定と測定](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/how-to-identify-outages.html)
+* [Adobe Commerce クラウド版のCPU割り当て計算](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-cpu-allocation-calculation.html?lang=ja)
+* [Adobe Commerce on cloudでホストのインスタンスのアップサイズが必要かどうかを確認します](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-check-if-upsize-for-hosts-instances-is-needed.html?lang=ja)
+* [Adobe Commerce on cloud用のホストのCPU設定を確認します](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-check-hosts-cpu-configuration.html?lang=ja)
+* [Adobe Commerce on cloudの障害発生時の特定と測定](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/how-to-identify-outages.html?lang=ja)
