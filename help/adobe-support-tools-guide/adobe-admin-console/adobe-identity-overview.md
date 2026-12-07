@@ -88,16 +88,16 @@ ID タイプにより、組織はユーザーのアカウントとデータを�
 </tr>
 <tr>
 <th scope="row"><strong>Creative Cloud エンタープライズ版およびDocument Cloud エンタープライズ版</strong></th>
-<td colspan="3">対応</td>
+<td colspan="3">サポートあり</td>
 </tr>
 <tr>
 <th scope="row"><strong>Creative Cloud グループ版およびDocument Cloud グループ版</strong></th>
 <td colspan="2">サポートなし</td>
-<td>対応</td>
+<td>サポートあり</td>
 </tr>
 <tr>
 <th scope="row"><strong>Experience Cloud</strong></th>
-<td colspan="3">対応</td>
+<td colspan="3">サポートあり</td>
 </tr>
 <tr>
 <th scope="row"><strong>おすすめ対象</strong></th>
@@ -174,11 +174,11 @@ Adobeでは、すべてのチームとエンタープライズ版のお客様が
 </tr>
 <tr>
 <th scope="row"><strong>Creative Cloud エンタープライズ版およびDocument Cloud エンタープライズ版</strong></th>
-<td>対応</td>
+<td>サポートあり</td>
 </tr>
 <tr>
 <th scope="row"><strong>Experience Cloud</strong></th>
-<td>対応</td>
+<td>サポートあり</td>
 </tr>
 <tr>
 <th scope="row"><strong>/に対してのみ使用可能</strong></th>
