@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a4ba265c36bd4ba6c7c563879834f2c59fdc58a4
+source-git-commit: 6e9e69239721640935373310a5a792cadf3817ea
 workflow-type: tm+mt
-source-wordcount: '2614'
+source-wordcount: '2701'
 ht-degree: 0%
 ---
 
@@ -40,6 +40,14 @@ ht-degree: 0%
 ![新機能](../adobe-support-tools-guide/assets/new.svg)
 ![修正](../adobe-support-tools-guide/assets/fix.svg)修正と機能強化
 ![&#x200B; バグ &#x200B;](../adobe-support-tools-guide/assets/bug.svg)既知の問題
+
+## 2026年12月9日 – Experience League サポートでPremium Learningのケースを送信する
+
+1. Premium Learning サブスクリプションをお持ちの場合は、Experience League サポートでPremium Learningに関するケースを送信できるようになりました。
+
+1. Premium Learningの使用権限は、1つの組織に関連付けられているわけではありません。 ログインしたメールアドレスにPremium Learningへのアクセス権がある場合は、選択した任意の組織からPremium Learning ケースを管理できます。
+
+1. 最初は、クラシックケースフォームを通じてのみケースを送信できます。 Premium Learningの&#x200B;**AI チャット**&#x200B;は、今後のリリースで追加される予定です。
 
 ## 2026年9月15日 – 日本での時間外サポートの更新
 
