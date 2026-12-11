@@ -19,14 +19,17 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: a4ba265c36bd4ba6c7c563879834f2c59fdc58a4
+source-git-commit: 4e5207091fcb0791a2ae238142c75f720c71f6ff
 workflow-type: tm+mt
-source-wordcount: '78'
+source-wordcount: '96'
 ht-degree: 0%
 ---
 # Adobe Commerceサポートの概要
 
 Adobe Commerce サポート記事では、Adobe Commerce サポートケースのオープンと管理、ポリシーとエスカレーションパスの理解、Adobe Commerce クラウドインフラストラクチャでの運用、パッチの適用、サポート関連ツールの使用について説明します。
 
+クラウドサービスのアップグレード、メンテナンス、バックアップ、スケーリング、およびサポートに関する回答については、[Adobe Commerce オンクラウドインフラストラクチャに関するFAQ](adobe-commerce-on-cloud-infrastructure-faq.md)を参照してください。
+
 Commerce以外の製品を含む完全なサポートガイドについては、[Adobe サポートとツールガイドの概要](../adobe-support-tools-guide-overview.md)を参照してください。
+
 
