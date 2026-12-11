@@ -56,7 +56,7 @@ Adobe Commerce on cloud infrastructureのサービスのアップグレード、
 
 Adobeがインフラストラクチャ側の変更を処理します。 必要に応じて`.magento/services.yaml`と`.magento.app.yaml`を更新し、変更が有効になるようにプロジェクト設定をデプロイする必要があります。
 
-[ サービスの設定](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/service/services-yaml)を参照してください。
+[&#x200B; サービスの設定](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/service/services-yaml)を参照してください。
 
 #### プロステージングサービスの変更を事前にスケジュールできますか？
 
@@ -70,7 +70,7 @@ Adobe Infrastructureに対して、少なくとも48営業時間前までに通�
 - 変更スケジュールを検討する前に、Adobe サポートの最終確認を待ちます。
 - Adobeでは、変更時にメンテナンスモードをお勧めします。
 
-[ サービスのベストプラクティスの更新](https://experienceleague.adobe.com/en/docs/commerce-operations/implementation-playbook/best-practices/maintenance/update-services)を参照してください。
+[&#x200B; サービスのベストプラクティスの更新](https://experienceleague.adobe.com/en/docs/commerce-operations/implementation-playbook/best-practices/maintenance/update-services)を参照してください。
 
 ### &#x200B;2. サービスのアップグレードとアプリケーションの責任
 
@@ -88,7 +88,7 @@ Adobeは、Pro ステージングおよび実稼動環境のMariaDB、Valkey/Red
 - 一部のデータベースのアップグレードでは、最初にオペレーティングシステムのアップグレードが必要です。
 - Pro ステージングの変更点をテストし、Adobe サポートで実稼動計画とメンテナンスウィンドウを確認します。
 
-[Commerce バージョンのアップグレード ](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version)を参照してください。
+[Commerce バージョンのアップグレード &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version)を参照してください。
 
 #### 自分でPro Integrationのサービスをアップグレードできますか？
 
@@ -126,7 +126,7 @@ Adobe Commerceのバージョンに対応したサービスバージョンを使
 
 お客様のチームまたは実装パートナーのエンジニアは、Adobe サポートとの連携、メンテナンスモードの有効化、必要に応じたデプロイ、重要なアプリケーションおよびビジネスワークフローの検証を行うために、スケジュールされた実稼動アップグレードウィンドウ全体を通じてオンラインで利用できる必要があります。 低トラフィック期間のスケジュール設定やメンテナンスモードの有効化は、この要件に代わるものではありません。
 
-[ アップグレード中のお客様の利用状況](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version#customer-availability-during-upgrades)を参照してください。
+[&#x200B; アップグレード中のお客様の利用状況](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version#customer-availability-during-upgrades)を参照してください。
 
 #### ストアフロントと管理者は引き続き利用できますか？
 
@@ -141,7 +141,7 @@ Adobe Commerceのバージョンに対応したサービスバージョンを使
 - **MariaDB、Redis/Valkey、OpenSearch、およびRabbitMQ:**&#x200B;を含むサービス変更を組み合わせると、1つのメンテナンスウィンドウで数時間かかる場合があります。 PHPのバージョン変更、Composerの依存関係の更新、Commerceのアプリケーションと拡張機能のアップグレード、必要なプロジェクトの設定の変更を管理し、デプロイメントとサービスの変更を連携させます。
 - **必要に応じて、オペレーティングシステムのアップグレード：** （ノードあたり約1時間）。 メンテナンスモードは2～3時間早く開始する必要がある場合があります。
 
-これは見積もりであり、保証ではありません。 ステージングのアップグレードのタイミングを利用して、実稼動計画を作成します。 実稼動サービスのアップグレードには事前の通知が必要です。上記の[ スケジュール要件](#how-much-notice-is-needed-for-a-pro-production-service-upgrade)を参照してください。
+これは見積もりであり、保証ではありません。 ステージングのアップグレードのタイミングを利用して、実稼動計画を作成します。 実稼動サービスのアップグレードには事前の通知が必要です。上記の[&#x200B; スケジュール要件](#how-much-notice-is-needed-for-a-pro-production-service-upgrade)を参照してください。
 
 #### サービスのアップグレード後はどうすればよいですか？
 
@@ -149,7 +149,7 @@ Adobe Commerceのバージョンに対応したサービスバージョンを使
 
 Commerce アプリケーションのバージョンが変更されていない場合でも、Adobeがサービスの変更を完了した後に環境をデプロイします。 OpenSearchの場合は、完全なインデックス再作成を計画します。 RabbitMQの場合は、再デプロイしてメッセージキューを再初期化します。 そして、アップグレードの完了を検討する前に、チームでストアフロント、管理者、重要なアプリケーションワークフローをテストする必要があります。
 
-[Commerce バージョンのアップグレード ](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version)を参照してください。
+[Commerce バージョンのアップグレード &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version)を参照してください。
 
 ### &#x200B;4. オペレーティングシステムのメンテナンス
 
@@ -183,13 +183,13 @@ Cloud アカウント所有者は、事前メール通知を受け取ります�
 
 ダウングレードまたはロールバックは非標準であり、最後の手段と見なされます。 Adobeは、リスクと回復計画を評価した後、それが技術的に実現可能で適切かどうかを確認し、サポートチケットを提出してオプションについて話し合います。 ダウングレードされたデータベースサービスが空で開始されるため、お客様が作成したデータベースバックアップまたはダンプからデータをリストアする必要があります。 アップグレードする前に、データベースとコードバックアップを作成して検証し、Adobe サポートと連携してメンテナンスモードを有効にします。
 
-クラウドの[ バックアップ（スナップショット）に関するFAQ](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/faq/backup-snapshot-on-cloud-faq#preparing-for-an-upgrade)を参照してください。
+クラウドの[&#x200B; バックアップ（スナップショット）に関するFAQ](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/faq/backup-snapshot-on-cloud-faq#preparing-for-an-upgrade)を参照してください。
 
 #### 手動バックアップを作成するにはどうすればよいですか？
 
-StarterとPro統合の場合は、Cloud Consoleから手動バックアップを作成するか、Cloud CLIからスナップショットを作成します。 環境には[管理者ロール ](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/user-access)が必要です。 手動バックアップは7日以内に復元できます。
+StarterとPro統合の場合は、Cloud Consoleから手動バックアップを作成するか、Cloud CLIからスナップショットを作成します。 環境には[管理者ロール &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/user-access)が必要です。 手動バックアップは7日以内に復元できます。
 
-Pro ステージングおよび実稼動の場合、個別の手動データベースバックアップが必要な場合は、データベースダンプを作成します。 お客様のチームは、データベースダンプの作成とリストアを担当します。Adobe/Platformでは、お客様が管理するダンプ/リストア操作は実行されません。 [ データベースのバックアップ ](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/database-dump)を参照してください。
+Pro ステージングおよび実稼動の場合、個別の手動データベースバックアップが必要な場合は、データベースダンプを作成します。 お客様のチームは、データベースダンプの作成とリストアを担当します。Adobe/Platformでは、お客様が管理するダンプ/リストア操作は実行されません。 [&#x200B; データベースのバックアップ &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/database-dump)を参照してください。
 
 また、Pro ステージングおよび実稼動クラスターで直接コードをバックアップすることもできます。 次のコマンドは、`pub/media`を除外しながら、リストされたアプリケーションとプロジェクトのパスから`var/support`の下に圧縮アーカイブを作成します。 データベースはバックアップされません。必要に応じて別のデータベースダンプを作成します。 アーカイブを利用する前に、プロジェクトに含まれるパスと除外事項を確認します。 ターミナルでコマンドを実行し、追加または除外するフォルダーまたはパスを調整します。
 
@@ -198,7 +198,7 @@ mkdir -p var/support
 /usr/bin/nice -n 15 /bin/tar -czhf var/support/code-$(date +"%Y%m%d%H%M%p").tar.gz app bin composer.* dev lib pub/*.php pub/errors setup vendor --exclude='pub/media'
 ```
 
-[ バックアップ管理](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/snapshots)を参照してください。
+[&#x200B; バックアップ管理](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/snapshots)を参照してください。
 
 #### 自動バックアップから復元をリクエストするにはどうすればよいですか？
 
@@ -210,7 +210,7 @@ Pro ステージングまたは実稼動環境で災害復旧バックアップ�
 
 適格な手動スナップショット・リストアの場合、Experience Leagueは、60 GBのデータベースの場合は約1時間、200 GB以上のデータベースの場合は5時間の範囲の例を提供します。 これらはリストアの見積もりであり、保証ではありません。また、手動によるスナップショットのリストアは、Pro ステージングまたは実稼動では使用できません。
 
-[ データベースのバックアップ ](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/database-dump)を参照してください。
+[&#x200B; データベースのバックアップ &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/database-dump)を参照してください。
 
 ### &#x200B;6. 容量、ストレージ、自動拡張
 
@@ -218,9 +218,9 @@ Pro ステージングまたは実稼動環境で災害復旧バックアップ�
 
 標準サイズのPro Integration環境を使用している場合は、Adobe Commerce サポートを通じてEnhanced Integrationへのアップグレードをリクエストできます。
 
-拡張統合では、より多くのリソースが提供されますが、すべてのパフォーマンスの問題が解決されるわけではありません。 メリットは、アプリケーションのリソース要件によって異なります。 統合環境のパフォーマンス プラクティスについては、[統合環境ガイダンス ](https://experienceleague.adobe.com/en/docs/commerce-cloud-service/user-guide/architecture/starter-architecture?lang=en#integration-environment)を参照してください。
+拡張統合では、より多くのリソースが提供されますが、すべてのパフォーマンスの問題が解決されるわけではありません。 メリットは、アプリケーションのリソース要件によって異なります。 統合環境のパフォーマンス プラクティスについては、[統合環境ガイダンス &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-cloud-service/user-guide/architecture/starter-architecture?lang=en#integration-environment)を参照してください。
 
-[統合環境の機能強化リクエスト ](https://experienceleague.adobe.com/ja/docs/experience-cloud-kcs/kbarticles/ka-27242)を参照してください。
+[統合環境の機能強化リクエスト &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-cloud-kcs/kbarticles/ka-27242)を参照してください。
 
 #### Pro ステージングおよび実稼動用のアップサイズとは？
 
@@ -253,7 +253,7 @@ Adobeは、増減と元のサイズへのリターンの両方をスケジュー
 
 自動スケーリングが有効になると、アウトバウンドトラフィックはサービスノード IPから送信されます。 サードパーティ製のを必要に応じて更新します。 計画的なトラフィックの多いイベントに先立って、キャパシティを要求し続けます。
 
-[拡張アーキテクチャ ](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/architecture/scaled-architecture)および[自動拡張](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/architecture/autoscaling)を参照してください。
+[拡張アーキテクチャ &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/architecture/scaled-architecture)および[自動拡張](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/architecture/autoscaling)を参照してください。
 
 #### 水平方向の自動スケーリングの有効化にはどのくらいの時間がかかり、どのトリガーの拡張が必要ですか？
 
@@ -282,7 +282,7 @@ Adobeは、増減と元のサイズへのリターンの両方をスケジュー
 
 連続したディスクの増加は、AWSのクールダウンの影響を受ける可能性があります。 引き上げをリクエストする前に、Adobe サポートでタイミングを確認してください。
 
-[ ディスク領域の管理](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/manage-disk-space)を参照してください。
+[&#x200B; ディスク領域の管理](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/manage-disk-space)を参照してください。
 
 ### &#x200B;7. ドメインと証明書
 
@@ -297,7 +297,7 @@ Adobeがドメインを追加したら、各ホスト名に必要なレコード
 
 apex ドメインとサブドメインの両方を設定する場合は、それぞれに適切なレコードを設定します。 DNS ゾーンに制限のあるCAA ポリシーがある場合は、Let&#39;s Encryptが証明書を発行することを許可する必要があります。
 
-[ チェックリストを起動](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/launch/checklist)を参照してください。
+[&#x200B; チェックリストを起動](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/launch/checklist)を参照してください。
 
 #### SSL証明書のプロビジョニングにはどのくらいの時間がかかりますか？
 
@@ -321,7 +321,7 @@ SFTPで証明書ファイルを`var/ssl`などのweb アクセスできないサ
 - **更新：**&#x200B;有効期限の30日以上前に更新します。 それ以外の場合は、Adobeの自動処理により、カスタム証明書がLet&#39;s Encrypt証明書に置き換えられます。
 - **ワイルドカード証明書：**&#x200B;は、カスタム証明書としてのみサポートされます。
 
-[ カスタム SSL証明書の有効期限に関する情報](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/custom-ssl-certificate-expiration-information)を参照してください。
+[&#x200B; カスタム SSL証明書の有効期限に関する情報](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/custom-ssl-certificate-expiration-information)を参照してください。
 
 ### &#x200B;8. アクセスと接続性
 
@@ -331,7 +331,7 @@ SFTPで証明書ファイルを`var/ssl`などのweb アクセスできないサ
 
 #### サードパーティの許可リストに加える用の送信IP アドレスはどこで確認できますか？
 
-環境によって異なります。 統合の場合は、[地域IP アドレス ](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/regional-ip-addresses)で公開された地域IP アドレスを使用します。 Pro ステージングおよび実稼動の場合、アウトバウンドトラフィックは、プロジェクトアーキテクチャに応じて、コアノードまたはサービスノードを介したノードアドレスまたはNAT ベースのエグレスを使用できます。 サードパーティの許可リストを更新する前に、Adobe サポートに対して、お客様の環境に適用できるアウトバウンド IP アドレスを確認するように依頼します。 自動スケーリングが有効になっている場合は、サービスノード IPも必要かどうかを確認します。 サポートが必要な場合は、サポートケースを開きます。
+環境によって異なります。 統合の場合は、[地域IP アドレス &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/regional-ip-addresses)で公開された地域IP アドレスを使用します。 Pro ステージングおよび実稼動の場合、アウトバウンドトラフィックは、プロジェクトアーキテクチャに応じて、コアノードまたはサービスノードを介したノードアドレスまたはNAT ベースのエグレスを使用できます。 サードパーティの許可リストを更新する前に、Adobe サポートに対して、お客様の環境に適用できるアウトバウンド IP アドレスを確認するように依頼します。 自動スケーリングが有効になっている場合は、サービスノード IPも必要かどうかを確認します。 サポートが必要な場合は、サポートケースを開きます。
 
 #### 管理者に403 エラーが表示されるのはなぜですか？
 
@@ -339,7 +339,7 @@ SFTPで証明書ファイルを`var/ssl`などのweb アクセスできないサ
 
 #### AWS PrivateLinkを設定するにはどうすればよいですか？
 
-プロジェクト ID、AWS アカウント ID、エンドポイントサービス名、必要なポート（MySQLの場合は3306など）を含むサポートチケットを送信します。 Adobeとチームは、それぞれ接続の1つの側面を完了し、保留中の接続を受け入れます。 設定には通常、数日かかります。 前提条件と設定の詳細については、[PrivateLink サービス ](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/privatelink-service)を参照してください。
+プロジェクト ID、AWS アカウント ID、エンドポイントサービス名、必要なポート（MySQLの場合は3306など）を含むサポートチケットを送信します。 Adobeとチームは、それぞれ接続の1つの側面を完了し、保留中の接続を受け入れます。 設定には通常、数日かかります。 前提条件と設定の詳細については、[PrivateLink サービス &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/privatelink-service)を参照してください。
 
 #### New Relicにアクセスするにはどうすればよいですか？
 
@@ -347,7 +347,7 @@ SFTPで証明書ファイルを`var/ssl`などのweb アクセスできないサ
 
 New Relicの&#x200B;**管理** > **ユーザー管理**&#x200B;の下でアカウントを追加するようにアカウント所有者に依頼します。
 
-- **複数のアカウント：**&#x200B;は、アカウント切り替え機能を使用して正しいアカウントを選択します。 「](https://knowledge.newrelic.com/s/article/Multiple-Accounts-Found-when-logging-in)にログインすると複数のアカウントが見つかりました」を参照してください。[
+- **複数のアカウント：**&#x200B;は、アカウント切り替え機能を使用して正しいアカウントを選択します。 「[&#128279;](https://knowledge.newrelic.com/s/article/Multiple-Accounts-Found-when-logging-in)にログインすると複数のアカウントが見つかりました」を参照してください。
 - **Nerdletが見つかりません：** アプリが有効になっていないか、ユーザーが基本アクセスのみを持っている可能性があります。
 - **プロジェクトが設定されていないか、アカウントオーナーがアクセスできません：** Adobe カスタマーテクニカルアドバイザー（CTA）に連絡するか、設定支援のためにサポートチケットを送信してください。
 
@@ -361,13 +361,13 @@ New Relicの&#x200B;**管理** > **ユーザー管理**&#x200B;の下でアカ�
 
 いいえ。 SSH アクセスには、環境上の役割を持つプロジェクトユーザーが必要です。 ベンダーがファイルの転送のみを必要とする場合は、sFTPを使用します。
 
-[ セキュア接続](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/secure-connections)を参照してください。
+[&#x200B; セキュア接続](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/secure-connections)を参照してください。
 
 #### SSH経由で接続できないのはなぜですか？
 
 ユーザーがその環境の役割を持つプロジェクトに追加され、多要素認証が設定されていることを確認します。 SSH キーまたはユーザーを追加した場合は、環境を再デプロイします。
 
-ユーザーまたはSSH キー](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-34043)を追加した後、[SSH アクセスが拒否されました。
+ユーザーまたはSSH キー[&#128279;](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-34043)を追加した後、SSH アクセスが拒否されました。
 
 ### &#x200B;9. メール （SendGrid）
 
@@ -389,7 +389,7 @@ Pro環境で、`/var/log/mail.log`で配信エラーを確認します。これ�
 
 問題が解決しない場合は、環境、影響を受ける受信者アドレス、メッセージの件名、おおよその送信時間を含むサポートチケットを送信します。 サポートは、直近30日間のSendGrid アクティビティログを確認できます。
 
-[SendGrid メールサービス ](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/sendgrid)および[送信メールの設定](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/outgoing-emails)を参照してください。
+[SendGrid メールサービス &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/sendgrid)および[送信メールの設定](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/outgoing-emails)を参照してください。
 
 #### 過去30日間のメールログを取得できますか？
 
@@ -407,7 +407,7 @@ Pro環境で、`/var/log/mail.log`で配信エラーを確認します。これ�
 
 **メッセージサイズ：**&#x200B;個のメッセージは、合計で30 MBに制限されています。 添付ファイルを10 MB未満に抑えます。
 
-SendGrid クレジットが](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-25701)を超えた場合に送信されない[電子メール、SendGrid ファイルの制限](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/sendgrid-file-limitation)、[迷惑メール ](https://experienceleague.adobe.com/ja/docs/experience-cloud-kcs/kbarticles/ka-27596)を参照してください。[
+SendGrid クレジットが[&#128279;](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-25701)を超えた場合に送信されない[電子メール、SendGrid ファイルの制限](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/sendgrid-file-limitation)、[迷惑メール &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-cloud-kcs/kbarticles/ka-27596)を参照してください。
 
 ### &#x200B;10. 資格情報とデプロイメント
 
@@ -439,7 +439,7 @@ vendor/bin/ece-tools cron:disable
 vendor/bin/ece-tools cron:enable
 ```
 
-[Crons プロパティ ](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/app/properties/crons-property)を参照してください。
+[Crons プロパティ &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/app/properties/crons-property)を参照してください。
 
 ### &#x200B;11. サポートを受ける
 
