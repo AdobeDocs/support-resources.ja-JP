@@ -6,9 +6,9 @@ feature: Support
 type: Documentation
 index: true
 role: User, Admin
-source-git-commit: 5c224ff05365a96b1259adcde2bea70061fe27e5
+source-git-commit: 4e5207091fcb0791a2ae238142c75f720c71f6ff
 workflow-type: tm+mt
-source-wordcount: '397'
+source-wordcount: '403'
 ht-degree: 1%
 ---
 # Adobe サポートおよびツールガイド {#adobe-support-tools-guide}
@@ -35,7 +35,7 @@ ht-degree: 1%
   - [グローバルな経営体制の導入](adobe-admin-console/adopt-global-administration.md)
   - [組織の階層の管理](adobe-admin-console/set-up-organizations.md)
   - [複数の組織と製品に対するライセンス割り当てレポートの作成](adobe-admin-console/create-license-assignment-reports-for-multiple-organizations.md)
-  - [Global Admin Consoleで組織を選択する](adobe-admin-console/select-an-organization-in-the-global-admin-console.md)
+  - [Select Global Admin Consoleにおける企業](adobe-admin-console/select-an-organization-in-the-global-admin-console.md)
   - [管理者の管理](adobe-admin-console/manage-administrators.md)
   - [Global Admin Consoleでの製品プロファイルの管理](adobe-admin-console/manage-product-profiles.md)
   - [Global Admin Consoleでの組織ポリシーの更新](adobe-admin-console/update-policies.md)
@@ -53,6 +53,7 @@ ht-degree: 1%
   - [よくある質問](faq.md)
 - Adobe Commerceサポート {#adobe-commerce-support}
   - [Adobe Commerceサポートの概要](adobe-commerce-support/adobe-commerce-support-overview.md)
+  - [Adobe Commerce on cloud infrastructureに関するFAQ](adobe-commerce-support/adobe-commerce-on-cloud-infrastructure-faq.md)
   - Adobe Commerceの休暇対応 {#adobe-commerce-holiday-readiness}
     - [概要](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/holiday-readiness-overview.md)
     - [パフォーマンスの最適化](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/performance-optimization.md)
