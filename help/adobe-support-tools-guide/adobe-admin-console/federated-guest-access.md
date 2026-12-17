@@ -56,7 +56,7 @@ Federated guest accessを使用すると、エンタープライズ管理者は�
 - GenStudio
 - Workfront
 
-ライセンスを使用せずに、フェデレーションゲスト [に他の製品を割り当てることができません](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html)。 外部パートナーに他の製品を提供するには、適切なライセンス使用権限を提供する[別のオンボーディング方法](https://helpx.adobe.com/business/enterprise/users/users-and-groups/manage-users-individually.html)を使用してください。
+ライセンスを使用せずに、フェデレーションゲスト [に他の製品を割り当てることができません](https://helpx.adobe.com/jp/business/enterprise/products-entitlements/manage-products/assign-products.html)。 外部パートナーに他の製品を提供するには、適切なライセンス使用権限を提供する[別のオンボーディング方法](https://helpx.adobe.com/jp/business/enterprise/users/users-and-groups/manage-users-individually.html)を使用してください。
 
 ## フェデレーテッドゲストアクセスの利点
 
@@ -121,9 +121,9 @@ IdPは引き続き信頼できる唯一の情報源です。 外部パートナ�
 
 フェデレーションゲストのオンボーディングは、通常のフェデレーションユーザーのオンボーディングを反映します。
 
-- **ドメインを設定：**&#x200B;管理者[&#x200B; ゲストドメインを設定](https://helpx.adobe.com/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html) Admin Console。
+- **ドメインを設定：**&#x200B;管理者[&#x200B; ゲストドメインを設定](https://helpx.adobe.com/jp/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html) Admin Console。
 - **ユーザーを追加：** フェデレーションゲストは、通常のフェデレーションユーザーと同じように追加されます。
-- **製品の割り当て：**&#x200B;製品は[割り当て](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html)と同じですが、割り当てることができるのは[&#x200B; サポートされている製品](#supported-products)のみです。 Photoshopなどのサポートされていない製品は、ライセンスを使用せずに失敗します。
+- **製品の割り当て：**&#x200B;製品は[割り当て](https://helpx.adobe.com/jp/business/enterprise/products-entitlements/manage-products/assign-products.html)と同じですが、割り当てることができるのは[&#x200B; サポートされている製品](#supported-products)のみです。 Photoshopなどのサポートされていない製品は、ライセンスを使用せずに失敗します。
 - **共同作業の招待メールを送信：**&#x200B;招待メールには、アセットまたはインスタンスを所有する組織名が含まれているので、ユーザーがプロファイルまたはアカウントを切り替える際の混乱が軽減されます。
 
 フェデレーションゲストのログイン体験をより簡単にするために、ディレクトリ固有のログインリンクを提供することを検討してください。 Admin Consoleにログインリンクがあります。
@@ -138,7 +138,7 @@ IdPは引き続き信頼できる唯一の情報源です。 外部パートナ�
 
 最初のサインイン時に、フェデレーションゲストは自分のメールアドレスを確認し、招待組織に参加することに同意します。 その後、IdPによるログインを含め、従業員などの招待会社のIdPを介してログインします。
 
-標準のAdobe サインインページにメールアドレスを入力しても、フェデレーションゲストアカウントは開かれません。 代わりに、[IdPが開始するログイン &#x200B;](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/idp-initiated-sso-login.html)または管理者からのログインリンクを使用してください。
+標準のAdobe サインインページにメールアドレスを入力しても、フェデレーションゲストアカウントは開かれません。 代わりに、[IdPが開始するログイン &#x200B;](https://helpx.adobe.com/jp/business/enterprise/identity-sso/set-up-identity/idp-initiated-sso-login.html)または管理者からのログインリンクを使用してください。
 
 1つの電子メールアドレスが複数のAdobe アカウントにリンクされている場合、アカウント切り替え機能は、ログイン後にすべての電子メールアドレスを一覧表示します。 プロファイルの切り替えとは異なり、各アカウントには独自のフェデレーションまたは認証方法があるため、アカウントを切り替えるには再認証が必要です。
 
@@ -167,9 +167,9 @@ IdPは引き続き信頼できる唯一の情報源です。 外部パートナ�
 
 既に外部パートナーを組織にオンボーディングしている場合は、新しいフェデレーションゲストアカウントを作成するのではなく、それらのアカウントを更新します。 これにより、アセットやデータの損失を回避できます。
 
-元のメールアドレスを使用して外部パートナーを追加した場合は、認証アカウントを更新する必要があります。 [&#x200B; ユーザーのID タイプの変更](https://helpx.adobe.com/business/enterprise/manage-users/switch-user-identity.html)を参照してください。
+元のメールアドレスを使用して外部パートナーを追加した場合は、認証アカウントを更新する必要があります。 [&#x200B; ユーザーのID タイプの変更](https://helpx.adobe.com/jp/business/enterprise/manage-users/switch-user-identity.html)を参照してください。
 
-クレームされたドメインと別のメールアドレスで外部パートナーをFederated IDとして追加した場合は、そのメールアドレスを更新する必要があります。 詳しくは、[&#x200B; ユーザーの詳細を編集](https://helpx.adobe.com/business/enterprise/manage-users/user-management-strategies/bulk-upload-users.html)を参照してください。
+クレームされたドメインと別のメールアドレスで外部パートナーをFederated IDとして追加した場合は、そのメールアドレスを更新する必要があります。 詳しくは、[&#x200B; ユーザーの詳細を編集](https://helpx.adobe.com/jp/business/enterprise/manage-users/user-management-strategies/bulk-upload-users.html)を参照してください。
 
 **フェデレーションゲストに対して製品の割り当てが失敗するのはなぜですか？**
 
