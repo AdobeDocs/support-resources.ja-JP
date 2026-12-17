@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 4b28824c942028c3152a2b59f15bcde436a91185
+source-git-commit: f7e3b5a715c00225ec53f37866b80e65a10aaf5a
 workflow-type: tm+mt
 source-wordcount: '218'
 ht-degree: 0%
@@ -36,4 +36,3 @@ ht-degree: 0%
 - **[Adobe Admin Console](adobe-admin-console/admin-console-overview.md)** – 組織およびGlobal Admin Consoleの管理：役割、ユーザー、製品、ポリシー、レポート、および関連タスク。
 - **[Adobe Commerce サポート](adobe-commerce-support/adobe-commerce-support-overview.md)** — Experience LeagueのCommerce サポートに加えて、ツール、クラウドオペレーション、セキュリティとパッチ適用、チケットプラクティス、プライバシー、プラットフォームライフサイクルに関する記事が含まれます。
 - **[Adobe Workfront サポート](faq.md)** — Workfront コンテキストでのAdobe Business PlatformとAdmin Consoleに関するよくある質問。
-
