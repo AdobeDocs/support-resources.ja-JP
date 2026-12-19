@@ -243,7 +243,7 @@ Adobeでは、ホリデーシーズンに向けてCustomer Journey Analytics イ
 
 ### 拡張の準備
 
-「[計画と方向転換：繁忙期2026](https://experienceleague.adobe.com/en/perspectives/planning-and-pivoting-a-strategic-approach-to-peak-season-2026){target="_blank"}の戦略的アプローチ」の推奨事項に従ってください。このガイドでは、Adobe Commerce（およびオプションのAdobe Experience Cloud ツール）を使用して実用的な戦略を提供し、最も混雑する時期に優れた顧客体験を計画、方向転換、配信するのに役立ちます。
+「[計画と方向転換：繁忙期2026](https://experienceleague.adobe.com/ja/perspectives/planning-and-pivoting-a-strategic-approach-to-peak-season-2026){target="_blank"}の戦略的アプローチ」の推奨事項に従ってください。このガイドでは、Adobe Commerce（およびオプションのAdobe Experience Cloud ツール）を使用して実用的な戦略を提供し、最も混雑する時期に優れた顧客体験を計画、方向転換、配信するのに役立ちます。
 
 ### ベストプラクティス
 
